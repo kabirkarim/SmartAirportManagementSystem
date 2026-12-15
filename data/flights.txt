@@ -1,0 +1,6 @@
+101|PK101|Karachi|09:00|On Time|50|48
+102|PK102|Lahore|14:30|On Time|40|39
+105|PK105|Islamabad|11:30|Boarding|30|30
+110|PK110|Dubai|18:00|Scheduled|60|60
+1|PK101|Karachi|19:20|Delayed|20|20
+

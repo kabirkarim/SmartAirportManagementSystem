@@ -1,0 +1,3 @@
+9001|1020|105|Window seat preferred|PENDING
+9002|1012|110|Aisle seat|PENDING
+9003|1001|102|Early request|PROCESSED
